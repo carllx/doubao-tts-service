@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+
+# Test outputs
+test/*.aac
+test/*.mp3
+test/*.wav
+test/*.srt
+test/*.json
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Cookie files (sensitive)
+.doubao-cookies.json
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo

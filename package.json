@@ -1,0 +1,26 @@
+{
+  "name": "doubao-tts-service",
+  "version": "1.1.0",
+  "description": "豆包 TTS API - 44种音色、SRT字幕生成、HTTP服务",
+  "main": "lib/tts-core.js",
+  "bin": {
+    "tts-server": "./cli/tts-server.js",
+    "tts-client": "./cli/tts-client.js"
+  },
+  "scripts": {
+    "start": "node cli/tts-server.js",
+    "server": "node cli/tts-server.js",
+    "test": "echo \"No tests yet\""
+  },
+  "keywords": ["tts", "text-to-speech", "doubao", "豆包", "语音合成"],
+  "author": "",
+  "license": "MIT",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "puppeteer-core": "^24.33.0",
+    "ws": "^8.18.3"
+  }
+}
